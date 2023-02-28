@@ -60,4 +60,6 @@ The original sound is suppressed and replaced with a virtual sound
 # Sound Design
 
 ## Feedback sounds
-Whenever a player is asked to do something, when they do, an auditory feedback should be played
+- whenever a player is asked to do something, when they do, an auditory feedback should be played
+- otherwise the interaction feels empty and meaningless
+
