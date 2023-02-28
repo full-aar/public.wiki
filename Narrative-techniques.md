@@ -1,5 +1,8 @@
-Since 6DoF AAR is a very young medium and art form, its narrative language is yet to be developed. One of the main goals of our Full-AAR project is to use and test several narrative techniques in practice. Here, we present some findings and ideas of how stories and individual narrative elements could be conveyed on 6DoF AAR.
+Since 6DoF AAR is a very young medium and art form, its narrative language is yet to be developed. One of the main goals of our Full-AAR project is to use and test several narrative techniques in practice. 
 
+One key subject seems to be the relationship of virtual sounds to their physical counterparts. In other words, there may be many narrative consequences depending on whether a sound is attached to a real-world object or not, whether it matches with the object or not, etc. Further, the acoustic space around the listener may or may not match with the real one, and that appears to be a powerful storytelling tool in this medium. In the project, we are also utilising the interactive capabilities the tracking technology offers us. Hence, those possibilities combined with the virtual spatial audio brings a whole new subset of narrative techniques to be explored.
+
+Here, we present some findings from our experiments and ideas of how stories and individual narrative elements could be conveyed on 6DoF AAR.
 
 # Story structures
 
