@@ -49,10 +49,10 @@ There are no ready-made technical solutions or artistic tools yet available for 
 
 
 ## Team
-Matias Harju - design, research, story, programming
-Ville Walo - design, story, bureaucracy
-Miranda Kastemaa - programming
-Teodors Kerimovs - virtual acoustics research (Aalto University)
-Mikko Honkanen - programming
-Anne Jämsä - narrative research
-Emilia Lehtinen - script consultancy
+Matias Harju - design, research, story, programming  
+Ville Walo - design, story, bureaucracy  
+Miranda Kastemaa - programming  
+Teodors Kerimovs - virtual acoustics research (Aalto University)  
+Mikko Honkanen - programming  
+Anne Jämsä - narrative research  
+Emilia Lehtinen - script consultancy  
