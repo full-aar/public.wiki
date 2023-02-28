@@ -55,3 +55,9 @@ The original sound of an object is heard, and augmented virtual sound is added o
 ### "Replaced"
 The original sound is suppressed and replaced with a virtual sound
 - requires an acoustically isolated auditory display system (e.g. closed-back headphones)
+
+
+# Sound Design
+
+## Feedback sounds
+Whenever a player is asked to do something, when they do, an auditory feedback should be played
