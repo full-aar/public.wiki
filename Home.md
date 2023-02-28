@@ -26,10 +26,11 @@ So far, we have encountered only a handful of headphone-based indoor AAR project
 
 University of Florida research project on enhancing museum exhibitions with 3D audio. Using ultrasonic location and orientation tracking by Marvelmind.
 
-OUTDOOR EXPERIENCES
+### OUTDOOR EXPERIENCES
 
 Growl Patrol by Queen's University in Ontario, Canada (2011): A geolocative audio game in a park utilising head tracking and spatialised audio on a horizontal 2D plane.
 
 [Sonic Traces](http://www.scopeaudio.com/portfolio/sonic-traces/) by Scopeaudio at Heldenplatz in Vienna: A large-scale location-based AAR experience about the history and future of Vienna. The experience supports headphones with head-tracking capability.
 
 [The Planets](https://the-planets.app/) by Sofilab UG and Münchner Philharmoniker: A interactive audio walk through the orchestral suite 'The Planets' by Gustav Holts. The app-based experience is available in multiple parks in European and US cities. Dramaturgy and sound design by Mathis Nitschke.
+
