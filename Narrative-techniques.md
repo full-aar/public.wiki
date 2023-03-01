@@ -8,7 +8,7 @@ Here, we present some findings from our experiments and ideas of how stories and
 
 There are probably no limits on how to structure a narrative AAR experience. It can be a strictly linear roller-coaster ride, a fully adaptive, game-like experience, something between, or something totally different.
 
-However, to give some inspiration, in the first demo of the Full-AAR project, we ended up using the following narrative structure.
+In the first demo of the Full-AAR project, we ended up using the following narrative structure.
 
 ### 5 main scenes
 - force-played at a specific time frame
@@ -26,38 +26,65 @@ However, to give some inspiration, in the first demo of the Full-AAR project, we
 - can be random or funny, too, as long as not breaking the immersion
 
 
-# Sound positioning
+# Spatial and contextual relationship between a sound and its source
 
-### "Attached"
-Sound attached to a visible/tangible/scentable source
-- e.g. sound emanating from a photo frame
-- e.g. sound behind a door
+Here, we're applying concepts introduced by [Matias Harju](https://matiasharju.com/projects/narrative_aar/narrative_aar.html).
 
-### "Detached"
-Acousmatic sound without a visible/tangible/scentable source
+## Spatial positioning techniques
+
+### Attachment
+- virtual sound attached to a real-world object (visible/tangible/scentable)
+- e.g. sound emanating from a photo frame, or a sound behind a door
+
+### Detachment/Acousmêtre
+- sound is "acousmatic" and has no perceivable counterpart in the real environment
 - e.g. a ghost
+- potentially challenging to make believable; also difficult to spatialise so that sound's position is clearly perceivable
 
-Potentially challenging to make believable. Also difficult to spatialise so that sound's position is clearly percievable.
 
-# Contextual relations between sound and its source
+### Location affiliation
+- soundscapes triggered by entering certain areas
 
-### "Match"
-Sound matches its source
-- e.g. radio programme played from a radio receiver
+### Spatial offset
+- e.g., sound of an airplane appears to be lagging behind
 
-### "Mismatch"
-Sound doesn't match with its source
+### Within-reach
+- sound inside the 'play area'
+
+### Out-of-reach
+- sound outside of the 'play area'
+
+### Spatial asynchronisation
+- virtual world coordinates relative to something else than the real environment
+- perhaps not the most useable technique... :-)
+
+
+## Contextual techniques
+
+### Match
+- sound matches its real-world counterpart
+- e.g. a radio programme played from a radio receiver
+- e.g. environmental sounds match the real-life surroundings
+
+### Mismatch
+- sound not matching its real-world counterpart
 - e.g. dog sounds coming from a person
+- e.g. environmental sounds displaced from the real-life surroundings (you stand in a gallery space but hear forest around you)
 
 Match and mismatch are, of course, highly contextual; e.g. a dog doesn't normally talk (dog + talk = mismatch), but in a story it can (dog + talk = match).
 
-### "Added" / "Augmented"
-The original sound of an object is heard, and augmented virtual sound is added on top of that
+
+### Additive enhancement
+- additional sound or effect attached to a real-world sound
 - e.g. a healthy car sound is augmented with a squeaky belt sound
 
-### "Replaced"
-The original sound is suppressed and replaced with a virtual sound
+### Masking
+- real-world sound masked by a virtual sound
 - requires an acoustically isolated auditory display system (e.g. closed-back headphones)
+
+### Manipulation
+- real-world sound manipulated by replacement
+- benefits from an acoustically isolated auditory display system
 
 
 # Sound Design
