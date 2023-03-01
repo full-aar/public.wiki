@@ -28,7 +28,7 @@ In the first demo of the Full-AAR project, we ended up using the following narra
 
 # Spatial and contextual relationship between a sound and its source
 
-Here, we're applying concepts introduced by [Matias Harju](https://matiasharju.com/projects/narrative_aar/narrative_aar.html).
+Here, we're applying concepts introduced by [Matias Harju](https://matiasharju.com/projects/narrative_aar/narrative_aar.html){:target="_blank"}.
 
 ## Spatial positioning techniques
 
