@@ -1,4 +1,4 @@
-This wiki presents some of the findings, methods and technologies used in the Full-AAR project. The Full-AAR project explores narrative possibilities and technical practices of Audio Augmented Reality (AAR) using accurate head and body tracking in six-degrees-of-freedom (6DoF). The idea is to obtain an illusion of virtual sounds coexisting with the real world and use that illusion to tell stories with a strong connection to the surrounding environment.
+Here, we present some of the findings, methods and technologies used in the Full-AAR project. The Full-AAR project explores narrative possibilities and technical practices of Audio Augmented Reality (AAR) using accurate head and body tracking in six-degrees-of-freedom (6DoF). The idea is to obtain an illusion of virtual sounds coexisting with the real world and use that illusion to tell stories with a strong connection to the surrounding environment.
 
 The project concentrates mainly on indoor experiences with the challenges of indoor positional tracking, not so much on outdoor experiences benefitting from satellite navigation technology embedded in modern mobile devices.
 
