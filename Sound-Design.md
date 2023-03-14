@@ -5,6 +5,8 @@ Many artistic sound design considerations are discussed on the Narrative Techniq
 - avoid proximity effect, use omnidirectional mic or enough distance
 - pro-quality recording equipment, flat-eq mic
 
+![Recording dialogue in an anechoic chamber](https://github.com/full-aar/6dof-aar/blob/main/recording_in_anechoic_chamber.jpg)
+
 ## Talking off the mic
 - in theory, could work to simulate a situation where character is facing away from the listener
 - however, the virtual-acoustic reflections won't work correctly (if possible to simulate in any case)
