@@ -11,5 +11,6 @@ Many artistic sound design considerations are discussed on the Narrative Techniq
 
 # Sound levels
 - should match real ones
+- however, full dynamic range of real life sounds may be challenging in a narrative setting 
 
 # 
