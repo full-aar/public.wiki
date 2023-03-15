@@ -1,10 +1,4 @@
-Here, we present some of the findings, methods and technologies used in the Full-AAR project. The Full-AAR project explores narrative possibilities and technical practices of Audio Augmented Reality (AAR) using accurate head and body tracking in six-degrees-of-freedom (6DoF). The idea is to obtain an illusion of virtual sounds coexisting with the real world and use that illusion to tell stories with a strong connection to the surrounding environment.
-
-The project concentrates mainly on indoor experiences with the challenges of indoor positional tracking, not so much on outdoor experiences benefitting from satellite navigation technology embedded in modern mobile devices.
-
-Full-AAR is hosted by [WHS Theatre Union](https://whs.fi/), a contemporary circus and visual-theatre group based in Helsinki, Finland, and is financially supported by the European Union NextGenerationEU fund.
-
-## 6DoF AAR
+# 6DoF AAR
 As a sub-genre of Augmented Reality (AR), AAR enhances the real world with virtual sounds instead of overlaid visual images. The Full-AAR project concentrates specifically on experiences where the user can move freely in a real-world space while the story—or other information—is mediated through headphones by virtual sounds embedded in the environment. In the optimal situation, regardless of the user's head and body movements, the sounds stay fixed to their positions relative to the environment and thus appear as coexisting with the reality. In addition, user's location, movements and direction of glance can be used to trigger interactive cues, thus advancing the non-linear narrative.
 
 ### Narrative possibilites
