@@ -27,3 +27,13 @@ Cons
 
 
 # Orientation tracking
+
+
+pros and cons of various tracking systems tested so far
+current solution using multiple stereo cameras (Stereolabs ZED) in outside-in fashion with body-tracking algorithms
+body-tracking enabling kinesthetic interaction by e.g. arm movements
+modular camera system with WiFi enabling setup in delicate and complex indoor environments
+ArUco markers on headphones used to identify users from each other and passers-by
+current solution for head orientation tracking using IMU sensor on headphones with a WiFi data uplink
+next step: experimenting with camera-based inside-out tracking
+
