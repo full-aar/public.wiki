@@ -6,7 +6,7 @@ This wiki will be constantly updated with new stuff as the project progresses.
 
 # Project in a nutshell
 
-<img src="https://github.com/full-aar/public/blob/main/Pictures/teepuppe.jpg" alt="Teepuppe" width="400" align="right"/>
+<img src="https://github.com/full-aar/public/blob/main/Pictures/teepuppe.jpg" alt="Teepuppe" width="400" align="left"/>
 
 Full-AAR is an artistic research project by [WHS Theatre Union](http://whs.fi/), a contemporary circus and visual theatre group based in Helsinki, Finland. The project explores the narrative possibilities of audio augmented reality (AAR) with six-degrees-of-freedom (6DoF). That is, experiences where the user can move freely in a real-world space while virtual sounds are embedded in the environment, played back through headphones. The idea is to obtain an illusion of virtual sounds coexisting with the real world, and use that illusion to tell stories with a strong connection to the surrounding environment.
 
