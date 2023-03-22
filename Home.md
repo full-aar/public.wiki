@@ -1,10 +1,8 @@
-# Welcome to the Full-AAR wiki!
-
 On these pages, we present the Full-AAR project and share our findings and suggestions on methods, technologies, and best practices for creatinn 6DoF AAR experiences.
 
 This wiki will be constantly updated with new stuff as the project progresses.
 
-# Project in a nutshell
+# Full-AAR in a nutshell
 
 <img src="https://github.com/full-aar/public/blob/main/Pictures/teepuppe.jpg" alt="Teepuppe" width="400" align="left"/>
 
