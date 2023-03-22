@@ -15,4 +15,11 @@ Many artistic sound design considerations are discussed on the Narrative Techniq
 - should match real ones
 - however, full dynamic range of real life sounds may be challenging in a narrative setting 
 
-# 
+|              | Peaks  | LUFS      |
+| ------------ | ------ | --------- |
+| Shouting     | -3 dB  | +3...6 LU |
+| Raised voice | -15 dB | -6..-9 LU |
+| Normal voice | -23 dB | -18 LU    |
+| Low voice    | -34 dB | -26 LU    |
+| Whisper      | -34 dB | -27 LU    |
+
