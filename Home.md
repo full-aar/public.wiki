@@ -32,9 +32,9 @@ The Full-AAR project is financially supported by the European Union NextGenerati
 
 # Team
 Matias Harju - design, research, story, programming  
-Ville Walo - design, story, administration
+Ville Walo - design, story, administration 
 Miranda Kastemaa - programming  
-Teodors Kerimovs - virtual acoustics research
+Teodors Kerimovs - virtual acoustics research  
 Mikko Honkanen - programming  
 Anne Jämsä - narrative research  
 Emilia Lehtinen - script consultancy  
