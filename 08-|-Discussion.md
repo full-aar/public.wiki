@@ -1,0 +1,3 @@
+- General suggestions, best-practices, etc.
+- The future of 6DoF AAR
+- Our plans
