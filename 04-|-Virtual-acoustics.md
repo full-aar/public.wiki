@@ -1,3 +1,5 @@
+W.I.P.
+
 In the current setup of the Full-AAR project, the virtual audio is handled in Unity by the dearVR plugin from [Dear Reality](https://www.dear-reality.com/). While providing rather good externalisation and natural sonic quality, other alternatives to dearVR are also being actively researched for enabling plausible room acoustics and sound propagation. We have started a partnership with the Aalto University Acoustics Lab to find a practical method for implementing the [common-slope model of late reverberation in coupled rooms](https://research.aalto.fi/en/publications/common-slope-modeling-of-late-reverberation-in-coupled-rooms) in the Full-AAR project, hopefully leading to a custom solution utilising the model.
 
 # Sound recording
