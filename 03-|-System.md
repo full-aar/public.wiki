@@ -1,6 +1,6 @@
-Here's an overview of the system used in Full-AAR project to create 6DoF AAR.
+Here, we will be giving an overview of the 6DoF AAR system we have constructed within the Full-AAR project. We will also be discussing improvements and alternate solutions.
 
-W.I.P.
+This page is still work in progress.
 
 ### Game engine 
 running on the "show computer" with
