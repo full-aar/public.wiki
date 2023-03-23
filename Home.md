@@ -38,3 +38,7 @@ Teodors Kerimovs - virtual acoustics research
 Mikko Honkanen - programming  
 Anne Jämsä - narrative research  
 Emilia Lehtinen - script consultancy  
+
+***
+
+![Funded by the European Union - NextGenerationEU](https://github.com/full-aar/public/blob/main/Pictures/funded_by_eu_300x78_pos.png)
