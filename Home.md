@@ -30,6 +30,16 @@ The Full-AAR project is financially supported by the European Union NextGenerati
 - Workflows and best practices
   - Finding useable and fluent workflows and methods for content-creation
 
+# Schedule
+
+The project started in September 2021, and with the current EU funding the project will last at least until the end of 2023. The first 1.5 years have been testing different the technologies for indoor tracking and virtual audio. Simultaneously, we have been brainstorming with countless narrative ideas and writing scenes for the first demo experience. (You can check the other pages on this wiki for more about our efforts and findings in positional tracking, virtual audio and narrative exploration.)
+
+Now, as the technical setup is about to work as intended, enabling a more or less smooth 6DoF AAR experience, we have been concentrating more on the first demo to be premiered this year (2023). The first dialogue recordings have been conducted in November 2022, and they will still continue during this spring. Narrative scripting in game engine and sound design work are getting more intense. We are also starting to make tests with two simultaneous users hearing the story from alternate points of view.
+
+We are also inviting visitors and different audiences to test and discuss the setup, narrative content, and level of immersion before the actual launch of the demo.
+
+We hope to be able to continue the project even after this year, aiming at more demos in various locations with interesting stories to be told.
+
 # Team
 Matias Harju - design, research, story, programming  
 Ville Walo - design, story, administration  
