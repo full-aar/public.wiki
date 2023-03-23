@@ -1,6 +1,6 @@
-W.I.P.
+Work in progress.
 
-Many artistic sound design considerations are discussed on the Narrative Techniques page, but here are some a bit more technical takes.
+Many artistic sound design considerations are discussed on the Narrative Techniques page, but here are some a bit more technical takes related to spatial audio and other than clearly narrative design.
 
 # Sound recording  
 <img src="https://github.com/full-aar/public/blob/main/Pictures/recording_in_anechoic_chamber.jpg" alt="Recording dialogue in an anechoic chamber" width="400" align="right"/>  
