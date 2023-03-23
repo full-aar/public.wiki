@@ -1,4 +1,6 @@
-W.I.P.
+Here, we will be explaining the necessity of 6DoF tracking for AAR, and the challenges we have faced with indoor tracking systems in our multi-room space with low ceiling. We'll go through the tracking systems we have tested as well as the current solution. We will also discuss the next step of using inside-out tracking.
+
+Work in progress.
 
 In the quest for an optimal positional tracking system, we have constructed a system combining the use multiple depth cameras by [Stereolabs](https://www.stereolabs.com/) with body-tracking algorithms, a [Quuppa](https://www.quuppa.com/) indoor positioning system (IPS) using BLE (Bluetooth Low Energy) tags and an array of AoA (Angle of Arrival) antennas, and an IMU (Inertial Measurement Unit) installed on the headphones for orientation tracking. Apart from orientation tracking, this solution follows an outside-in principle, and seems rather optimal for us during the current phase of the project. However, inside-out tracking options are also on the table, e.g. installing cameras on the user's headphones and estimating its location and orientation in the same manner as standalone VR and AR headsets do.
 
