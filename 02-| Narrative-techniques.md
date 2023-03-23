@@ -68,7 +68,7 @@ Match and mismatch are, of course, highly contextual; e.g. a dog doesn't normall
 
 There are probably no limits on how to structure a narrative AAR experience. It can be a strictly linear roller-coaster ride, a fully adaptive, game-like experience, something between, or something totally different.
 
-In the first demo of the Full-AAR project, we ended up using the following narrative structure.
+In the first demo of the Full-AAR project, to be premiered in 2023, we are using the following narrative structure.
 
 ### 5 main scenes
 - force-played at a specific time frame
