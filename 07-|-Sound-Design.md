@@ -2,12 +2,14 @@ W.I.P.
 
 Many artistic sound design considerations are discussed on the Narrative Techniques page, but here are some a bit more technical takes.
 
-# Sound recording
-- source material recorded in as dry and neutral acoustics as possible, preferably in an anechoic chamber
-- avoid proximity effect, use omnidirectional mic or enough distance
-- pro-quality recording equipment, flat-eq mic
+# Sound recording  
+<img src="https://github.com/full-aar/public/blob/main/Pictures/recording_in_anechoic_chamber.jpg" alt="Recording dialogue in an anechoic chamber" width="400" align="right"/>  
 
-<img src="https://github.com/full-aar/6dof-aar/blob/main/recording_in_anechoic_chamber.jpg" alt="Recording dialogue in an anechoic chamber" width="400" align="left"/>
+- source material recorded in as dry and neutral acoustics as possible, preferably in an anechoic chamber  
+- avoid proximity effect, use omnidirectional mic or enough distance  
+- pro-quality recording equipment, flat-eq mic  
+
+
 
 ## Talking off the mic
 - in theory, could work to simulate a situation where character is facing away from the listener
