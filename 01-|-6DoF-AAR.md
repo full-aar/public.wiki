@@ -1,16 +1,16 @@
 As a sub-genre of Augmented Reality (AR), AAR enhances the real world with virtual sounds instead of overlaid visual images. The Full-AAR project concentrates specifically on experiences where the user can move freely in a real-world space while the story—or other information—is mediated through headphones by virtual sounds embedded in the environment. In the optimal situation, regardless of the user's head and body movements, the sounds stay fixed to their positions relative to the environment and thus appear as coexisting with the reality. In addition, user's location, movements and direction of glance can be used to trigger interactive cues, thus advancing the non-linear narrative.
 
-### Narrative possibilites
+# Narrative possibilites
 6DoF AAR carries many intriguing possibilities for storytelling and immersive experiences. For example, it can be used to convey an alternative narrative of a certain place through virtual sounds interplaying with the real world. The medium is also potentially powerful in creating plausible illusions of something happening out of sight of the user, for instance, behind or inside an object.
 
 Unlike in traditional visual AR, in AAR the user's sight is not disrupted at all. In addition to the artistic possibilities it opens, this may be beneficial in places where situation awareness is important such as museums, shopping centres and other urban environments.
 
 AAR might also be an interesting medium for visually impaired people. In the Full-AAR project, we are inviting visually impaired to test our demos and give feedback on the experience. We are curious to learn how they encounter the interplay between the real space and artificial acoustic elements as well as how they judge the fidelity and plausibility of the virtual audio.
 
-## Related projects
+# Related projects
 So far, we have encountered only a handful of headphone-based indoor AAR projects utilising six-degrees-of-freedom. In the list below there are a few works we are aware of and have been inspired by. After them, a few interesting location-based outdoor examples are listed − utlising GNSS (satellite navigation) capabilities of mobile phones − even though our focus is currently greatly on tackling the challenges of indoor tracking.
 
-### Indoor experiences
+## Indoor experiences
 
 [Sound of Things](https://foerterer.com/sound-of-things.html) by Holger Förterer: Two simultaneous users hearing virtual sounds produced by items on a table. Nice, poetic sound design with accurate 6DoF optical tracking using infrared LEDs mounted on wireless headphones.
 
@@ -18,7 +18,7 @@ So far, we have encountered only a handful of headphone-based indoor AAR project
 
 University of Florida research project on enhancing museum exhibitions with 3D audio. Using ultrasonic location and orientation tracking by Marvelmind.
 
-### Outdoor experiences
+## Outdoor experiences
 
 Growl Patrol by Queen's University in Ontario, Canada (2011): A geolocative audio game in a park utilising head tracking and spatialised audio on a horizontal 2D plane.
 
@@ -26,3 +26,6 @@ Growl Patrol by Queen's University in Ontario, Canada (2011): A geolocative audi
 
 [The Planets](https://the-planets.app/) by Sofilab UG and Münchner Philharmoniker: A interactive audio walk through the orchestral suite 'The Planets' by Gustav Holts. The app-based experience is available in multiple parks in European and US cities. Dramaturgy and sound design by Mathis Nitschke.
 
+# Technical requirements
+
+W.I.P. Generally, what it takes to make a 6DoF AAR experience?
