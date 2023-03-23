@@ -1,5 +1,7 @@
 Here's an overview of the system used in Full-AAR project to create 6DoF AAR.
 
+W.I.P.
+
 ### Game engine 
 running on the "show computer" with
 - sound sources
