@@ -1,4 +1,4 @@
-Here, we will be discussing the different virtual audio solution we have been testing in the project. We will also share the prinicples of our own custom virtual acoustics solution. 
+Here, we will be discussing the different virtual audio solutions in game engine we have tested so far, as well as headphone and signal transmission considerations and sound design issues related to immersive audio for 6DoF AAR. project. We will also share the prinicples of our own custom virtual acoustics solution.
 
 Work in progress.
 
