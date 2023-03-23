@@ -2,35 +2,93 @@ Here, we will be explaining the necessity of 6DoF tracking for AAR, and the chal
 
 Work in progress.
 
-In the quest for an optimal positional tracking system, we have constructed a system combining the use multiple depth cameras by [Stereolabs](https://www.stereolabs.com/) with body-tracking algorithms, a [Quuppa](https://www.quuppa.com/) indoor positioning system (IPS) using BLE (Bluetooth Low Energy) tags and an array of AoA (Angle of Arrival) antennas, and an IMU (Inertial Measurement Unit) installed on the headphones for orientation tracking. Apart from orientation tracking, this solution follows an outside-in principle, and seems rather optimal for us during the current phase of the project. However, inside-out tracking options are also on the table, e.g. installing cameras on the user's headphones and estimating its location and orientation in the same manner as standalone VR and AR headsets do.
 
 # Location tracking (indoors)
 
 ## Optical outside-in
 
 ### Body tracking with ZED depth cameras
-The current solution.
-Identification of different bodies with fiducial markers. 
+Our current solution.
 Pros
+- body-tracking enables kinesthetic interaction by e.g. arm movements
+- modular camera system with WiFi enabling setup in delicate and complex indoor environments
 Cons
+- identification of different persons difficult
+  - fiducial markers (ArUco); our current solution 
+  - face recognition; tested, but not good results with OpenCV; better results with Visage, but expensive
+  - feature recognition (clothe colours, etc); tested with bad results
+- cameras + computers become rather expensive
 
 ### Optitrack
-Potentially not suitable for a venue with a complex layout with multiple rooms
-Pros 
+Pros
+- accurate
+- tracks head orientation + other objects
 Cons
+- expensive
+- trackable objects need to be equipped with optical markers
+- not very discrete
+- potentially not suitable for venues with complex multi-room layout
+- potentially not possible to install in delicate buildings
 
 ### HTC Vive
 Pros
+- accurate
+- tracks head orientation + other objects
+- not expensive
 Cons
+- limited areal range with four beacons
+- picky with LOS?; at least some bad experience
 
+## Radio-frequency outside-in
+
+### Pozyx (UWB)
+Pros
+- scalable system
+- orientation tracking (IMU) integrated in the tag
+Cons
+- inaccurate, especially 3D tracking
+- sensitive to environmental interference leading to unpredictable tracking
+- expensive when expanding the system
+
+### Quuppa (BLE AoA)
+Pros
+- scalable system
+Cons
+- doesn't work with low ceiling
+- 2D tracking only
+
+## Ultrasonic outside-in
+
+### Marvelmind
+Pros
+- relatively accurate
+Cons
+- makes audible tick sounds
+- very picky with LOS
 
 ## Optical inside-out
-Not yet tested
-Pros
-Cons
+
+### VIVE Self-Tracking Tracker
+Not yet released. Seems the winner.
+
+### Quest 2
+Not suitable as it is, but tested for concept.
+
+### Hololens 2
+Not suitable as it is, but will be tested for concept.
+
+### Iphone
+Attaching an iPhone on the headphones... Not tested yet, but has some crazy potential.
+
+### Sefl-made custom rig 
+Cameras connected to a Raspberry Pi with tracking software... Not tested yet, but has some potential.
 
 
 # Orientation tracking
+
+## IMU
+Pros
+Cons
 
 
 pros and cons of various tracking systems tested so far
