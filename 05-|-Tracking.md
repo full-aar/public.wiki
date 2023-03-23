@@ -9,10 +9,10 @@ Work in progress.
 
 ### Body tracking with ZED depth cameras
 Our current solution.
-Pros
+Pros  
 - body-tracking enables kinesthetic interaction by e.g. arm movements
 - modular camera system with WiFi enabling setup in delicate and complex indoor environments
-Cons
+Cons  
 - identification of different persons difficult
   - fiducial markers (ArUco); our current solution 
   - face recognition; tested, but not good results with OpenCV; better results with Visage, but expensive
@@ -20,10 +20,10 @@ Cons
 - cameras + computers become rather expensive
 
 ### Optitrack
-Pros
+Pros  
 - accurate
 - tracks head orientation + other objects
-Cons
+Cons  
 - expensive
 - trackable objects need to be equipped with optical markers
 - not very discrete
@@ -31,38 +31,38 @@ Cons
 - potentially not possible to install in delicate buildings
 
 ### HTC Vive
-Pros
+Pros  
 - accurate
 - tracks head orientation + other objects
 - not expensive
-Cons
+Cons  
 - limited areal range with four beacons
 - picky with LOS?; at least some bad experience
 
 ## Radio-frequency outside-in
 
 ### Pozyx (UWB)
-Pros
+Pros  
 - scalable system
 - orientation tracking (IMU) integrated in the tag
-Cons
+Cons  
 - inaccurate, especially 3D tracking
 - sensitive to environmental interference leading to unpredictable tracking
 - expensive when expanding the system
 
 ### Quuppa (BLE AoA)
-Pros
+Pros  
 - scalable system
-Cons
+Cons  
 - doesn't work with low ceiling
 - 2D tracking only
 
 ## Ultrasonic outside-in
 
 ### Marvelmind
-Pros
+Pros  
 - relatively accurate
-Cons
+Cons  
 - makes audible tick sounds
 - very picky with LOS
 
