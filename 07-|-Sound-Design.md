@@ -16,9 +16,10 @@ Many artistic sound design considerations are discussed on the Narrative Techniq
 - however, the virtual-acoustic reflections won't work correctly (if possible to simulate in any case)
 
 # Sound levels
-- should match real ones
-- however, full dynamic range of real life sounds may be challenging in a narrative setting 
+- the dynamic range of real-world sounds is a huge
+- preserving that in the virtual audio setting seems difficult, and maybe not even necessary
 
+ Some ballpark levels of human voice measured from one of our dialogue recording sessions in an anechoic chamber:
 |              | Peaks  | LUFS      |
 | ------------ | ------ | --------- |
 | Shouting     | -3 dB  | +3...6 LU |
