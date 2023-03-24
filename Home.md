@@ -44,7 +44,7 @@ We hope to be able to continue the project even after this year, aiming at more 
 
 # Team
 Matias Harju - design, research, story, programming  
-Ville Walo - design, story, administration  
+Ville Walo - design, story, narrative research, administration  
 Miranda Kastemaa - programming  
 Teodors Kerimovs - virtual acoustics research  
 Mikko Honkanen - programming  
