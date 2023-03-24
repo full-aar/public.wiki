@@ -1,8 +1,9 @@
-As a sub-genre of Augmented Reality (AR), AAR enhances the real world with virtual sounds instead of overlaid visual images. The Full-AAR project concentrates specifically on experiences where the user can move freely in a real-world space while the virtual sounds, played back through headphones, appear as embedded in the environment. The user's head is tracked by sensors and/or cameras, and when the head turns or moves, the computer counter-rotates and moves the virtual soundscape to keep it spatially fixed to the real environment. In the optimal situation, the virtual sounds appear as coexisting with the reality. 
+As a sub-genre of augmented reality (AR), audio augmented reality (AAR) enhances the real world with virtual sounds instead of overlaid visual images. In an AAR experience with six-degrees-of-freedom (6DoF), the user can move freely in a real-world space while the virtual sounds, played back through headphones, appear as embedded in the environment. The user's head is tracked by sensors, and when the head turns or moves in the space, the computer counter-rotates the virtual soundscape and moves it to the opposite direction to keep it spatially fixed to the real environment. This 6DoF approach potentially creates an illusion of another acoustic reality coexisting with the real world.
 
-This ability of turning head and moving around is called six-degrees-of-freedom or 6DoF for short. Hence, we call audio augmented reality with six-degrees-of-freedom by the name 6DoF AAR. However, suggestions for a better name are very much welcomed!
+The tracking system can also be used as an input method for interaction with the virtual world: audio events and dynamic narration can react to user’s
+location, head-orientation, and movements, thus advancing the non-linear narrative.
 
-As a bonus, tracking user's location, movements and direction of glance can be used to trigger interactive cues, thus advancing the non-linear narrative.
+We call this audio augmented reality with six-degrees-of-freedom by the name of 6DoF AAR. However, suggestions for a more convenient and sexy name are very much welcomed!
 
 # Narrative possibilites
 6DoF AAR carries many intriguing possibilities for storytelling and immersive experiences. For example, it can be used to convey an alternative narrative of a certain place through virtual sounds interplaying with the real world. The medium is also potentially powerful in creating plausible illusions of something happening out of sight of the user, for instance, behind or inside an object.
