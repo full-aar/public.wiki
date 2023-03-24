@@ -2,7 +2,7 @@ On these pages, we present the Full-AAR project and share our findings and sugge
 
 This wiki will be constantly updated with new stuff as the project progresses.
 
-# Full-AAR in a nutshell
+# The Full-AAR project
 
 <img src="https://github.com/full-aar/public/blob/main/Pictures/teepuppe.jpg" alt="Teepuppe" width="400" align="left"/>
 
