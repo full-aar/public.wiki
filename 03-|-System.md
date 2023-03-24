@@ -2,6 +2,17 @@ Here, we will be giving an overview of the 6DoF AAR system we have constructed w
 
 This page is still work in progress.
 
+### LAN (local area network)
+Connects all the devices together, including
+- show computer
+- MQTT server
+- Jetson Xavier computers w/ ZED stereo cameras
+- digital IEM transmitters w/ Dante interface
+- headphone orientation tracker (Arduino Nano with IMU)
+- WiFi router + connection to the Internet
+(- Quuppa server + Quuppa locators)
+(- Pozyx gateway)
+
 ### Show computer
 A Mac laptop running
 - game engine project (Unity)
@@ -19,16 +30,6 @@ A Unity project, which is the central piece of software in our setup, containing
 #### Dante virtual audio driver
 Feeds audio to wireless IEM transmitters via local area network (LAN).
 
-### LAN
-Connects all the devices together, including
-- show computer
-- MQTT server
-- Jetson Xavier computers w/ ZED stereo cameras
-- digital IEM transmitters w/ Dante interface
-- headphone orientation tracker (Arduino Nano with IMU)
-- WiFi router + connection to the Internet
-(- Quuppa server + Quuppa locators)
-(- Pozyx gateway)
 
 ### Headphones
 Open-back headphones (currently Sennheiser HD 650) equipped with
