@@ -5,12 +5,12 @@ This page is still work in progress.
 ### LAN (local area network)
 Connects all the devices together, including
 - show computer
-- MQTT server
+- MQTT broker (w/ Quuppa server)
 - Jetson Xavier computers w/ ZED stereo cameras
 - digital IEM transmitters w/ Dante interface
 - headphone orientation tracker (Arduino Nano with IMU)
 - WiFi router + connection to the Internet
-(- Quuppa server + Quuppa locators)
+(- Quuppa locators)
 (- Pozyx gateway)
 
 ### Show computer
@@ -38,11 +38,14 @@ Open-back headphones (currently Sennheiser HD 650) equipped with
 - battery system
 
 ### Camera tracking computers
-NVIDIA Jetson Xavier computers interpreting camera signal from Stereolabs ZED stereo/depth cameras with
+NVIDIA Jetson Xavier computers with Ubuntu interpreting camera signal from Stereolabs ZED stereo/depth cameras with
 - body tracking algorithm
 - ArUco marker algorithm for identifying users  
 
 The computers send the body joint coordinates of all visible persons with IDs based on ArUco markers to the MQTT server.
 Some computers connected to LAN via WiFI for easier installation.
 
-
+### MQTT Broker
+An Ubuntu machine running
+- MQTT broker
+(- Quuppa server)
