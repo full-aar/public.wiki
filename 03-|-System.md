@@ -9,9 +9,9 @@ Connects all the devices together, including
 - Jetson Xavier computers w/ ZED stereo cameras
 - digital IEM transmitters w/ Dante interface
 - headphone orientation tracker (Arduino Nano with IMU)
-- WiFi router + connection to the Internet
-(- Quuppa locators)
-(- Pozyx gateway)
+- WiFi router + connection to the Internet  
+- (Quuppa locators)  
+- Pozyx gateway)  
 
 ### Show computer
 A Mac laptop running
@@ -48,4 +48,4 @@ Some computers connected to LAN via WiFI for easier installation.
 ### MQTT Broker
 An Ubuntu machine running
 - MQTT broker  
-(- Quuppa server)
+- (Quuppa server)  
