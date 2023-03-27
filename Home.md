@@ -1,6 +1,6 @@
 On these pages, we present the Full-AAR project and share our findings and suggestions on methods, technologies, and best practices for creating 6DoF AAR experiences.
 
-This wiki will be constantly updated with new stuff as the project progresses.
+This wiki is still very much a work in progress and will be constantly updated with new stuff as the project progresses.
 
 # The Full-AAR project
 
