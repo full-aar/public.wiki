@@ -32,10 +32,20 @@ Feeds audio to wireless IEM transmitters via local area network (LAN).
 
 
 ### Headphones
+
+<img src="https://github.com/full-aar/public/blob/main/Pictures/headphones_prototype_2.jpg" alt="Listening to virtual sounds" width="400" align="right"/>
+
 Open-back headphones (currently Sennheiser HD 650) equipped with
 - "9dof" IMU chip (BNO055) connected to Arduino board (Nano 33 IoT) w/ WiFI connection to LAN
 - digital IEM receiver (MIPRO MI-58R)
-- battery system
+- battery system  
+
+Still an early prototype. Changes for the upcoming prototype versions:  
+- IEM receiver and battery system to be reduced in weight and size  
+- alternative to Arduino with smaller power consumption  
+- acoustically transparent headphones with smaller impedance to better match with the IEM receiver  
+- cover/casing
+- neat earpad cable routing
 
 ### Camera tracking computers
 NVIDIA Jetson Xavier computers with Ubuntu interpreting camera signal from Stereolabs ZED stereo/depth cameras with
