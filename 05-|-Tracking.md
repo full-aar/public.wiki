@@ -84,7 +84,7 @@ Attaching an iPhone on the headphones... Not tested yet, but has some crazy pote
 Cameras connected to a Raspberry Pi with tracking software... Not tested yet, but has some potential.
 
 
-# Orientation tracking
+# Head-tracking / Orientation tracking
 
 ## IMU
 Pros
