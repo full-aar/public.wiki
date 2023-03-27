@@ -36,7 +36,7 @@ Feeds audio to wireless IEM transmitters via local area network (LAN).
 <img src="https://github.com/full-aar/public/blob/main/Pictures/headphones_prototype_2.jpg" alt="Listening to virtual sounds" width="400" align="right"/>
 
 Open-back headphones (currently Sennheiser HD 650) equipped with
-- "9dof" IMU chip (BNO055) connected to Arduino board (Nano 33 IoT) w/ WiFI connection to LAN
+- head-tracker using "9dof" IMU chip (BNO055) connected to Arduino board (Nano 33 IoT) w/ WiFI connection to LAN
 - digital IEM receiver (MIPRO MI-58R)
 - battery system  
 
