@@ -47,5 +47,5 @@ Some computers connected to LAN via WiFI for easier installation.
 
 ### MQTT Broker
 An Ubuntu machine running
-- MQTT broker
+- MQTT broker  
 (- Quuppa server)
