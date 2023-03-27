@@ -4,11 +4,13 @@ This wiki will be constantly updated with new stuff as the project progresses.
 
 # The Full-AAR project
 
-<img src="https://github.com/full-aar/public/blob/main/Pictures/teepuppe.jpg" alt="Teepuppe" width="400" align="left"/>
+<img src="https://github.com/full-aar/public/blob/main/Pictures/teepuppe.jpg" alt="Teepuppe" width="400" align="right"/>
 
 Full-AAR is an artistic research project by [WHS Theatre Union](http://whs.fi/), a contemporary circus and visual theatre group based in Helsinki, Finland. The project explores the narrative possibilities of audio augmented reality (AAR) with six-degrees-of-freedom (6DoF). That is, experiences where the user can move freely in a real-world space while virtual sounds are embedded in the environment, played back through headphones. The idea is to obtain an illusion of virtual sounds coexisting with the real world, and use that illusion to tell stories with a strong connection to the surrounding environment.
 
 This non-profit project aims at developing 6DoF AAR as a storytelling medium with its own narrative language. The emphasis is on indoor experiences in complex multi-room environments such as historical buildings, home museums, etc. Since no comprehensive technical platforms or artistic tools yet exist for the medium, we have been testing a number of virtual audio solutions, indoor tracking systems, game engine workflows, system configurations, and narrative techniques since the start of the project in autumn 2021. Based on that work, we have been able to construct a setup enabling 6DoF AAR experiences for two or more simultaneous users in a multi-room indoor space.
+
+<img src="https://github.com/full-aar/public/blob/main/Pictures/listening_to_object_small.jpg" alt="Listening to virtual sounds" width="400" align="right"/>
 
 Further, to maximise the quality of acoustic illusion while keeping the system convenient to setup and run, we are developing a custom virtual audio solution in collaboration with [Aalto University Acoustics Lab](https://www.aalto.fi/en/aalto-acoustics-lab).
 
