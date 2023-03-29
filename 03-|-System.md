@@ -2,8 +2,6 @@ Here, we will be giving an overview of the 6DoF AAR system we have constructed w
 
 This page is still a work in progress.
 
-<img src="https://github.com/full-aar/public/blob/main/Pictures/Full-AAR_Network_Architecture.jpg" alt="Full-AAR network architecture" width="800" align="right"/>
-
 ### LAN (local area network)
 Connects all the devices together, including
 - main computer
@@ -13,6 +11,8 @@ Connects all the devices together, including
 - headphone orientation tracker (Arduino Nano with IMU)
 - WiFi router + connection to the Internet  
 - Pozyx gateway  
+
+<img src="https://github.com/full-aar/public/blob/main/Pictures/Full-AAR_Network_Architecture.jpg" alt="Full-AAR network architecture" width=100%>
 
 ### Main computer
 A Mac laptop running
@@ -34,7 +34,7 @@ Feeds audio to wireless IEM transmitters via local area network (LAN).
 
 ### Headphones
 
-<img src="https://github.com/full-aar/public/blob/main/Pictures/headphones_prototype_2.jpg" alt="Listening to virtual sounds" width="400" align="right"/>
+<img src="https://github.com/full-aar/public/blob/main/Pictures/headphones_prototype_2.jpg" alt="Listening to virtual sounds" width="400" align="right">
 
 Open-back headphones (currently Sennheiser HD 650) equipped with
 - head-tracker using "9dof" IMU chip (BNO055) connected to Arduino board (Nano 33 IoT) w/ WiFI connection to LAN
