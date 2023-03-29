@@ -1,19 +1,20 @@
 Here, we will be giving an overview of the 6DoF AAR system we have constructed within the Full-AAR project. We will also be discussing improvements and alternate solutions.
 
-This page is still work in progress.
+This page is still a work in progress.
+
+<img src="https://github.com/full-aar/public/blob/main/Pictures/Full-AAR_Network_Architecture.jpg" alt="Full-AAR network architecture" width="800" align="right"/>
 
 ### LAN (local area network)
 Connects all the devices together, including
-- show computer
-- MQTT broker (w/ Quuppa server)
+- main computer
+- MQTT broker
 - Jetson Xavier computers w/ ZED stereo cameras
 - digital IEM transmitters w/ Dante interface
 - headphone orientation tracker (Arduino Nano with IMU)
 - WiFi router + connection to the Internet  
-- (Quuppa locators)  
-- Pozyx gateway)  
+- Pozyx gateway  
 
-### Show computer
+### Main computer
 A Mac laptop running
 - game engine project (Unity)
 - Dante virtual audio driver
@@ -59,3 +60,7 @@ Some computers connected to LAN via WiFI for easier installation.
 An Ubuntu machine running
 - MQTT broker  
 - (Quuppa server)  
+
+### Pozyx Gateway  
+Used with Pozyx Tags for orientation tracking of some individual narrative items.  
+
