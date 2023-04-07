@@ -12,6 +12,8 @@ Unlike in traditional visual AR, in AAR the user's sight is not disrupted at all
 
 AAR might also be an interesting medium for visually impaired people. In the Full-AAR project, we are inviting visually impaired to test our demos and give feedback on the experience. We are curious to learn how they encounter the interplay between the real space and artificial acoustic elements as well as how they judge the fidelity and plausibility of the virtual audio.
 
+The use of headphones enables customised audio material to be fed to each listener, making the experience collective and private at the same time. The content can be modified according to the user, both in terms of content and time: audio information can offer different language, age level, and difficulty level versions, a plain language option, individual narrative content, etc.
+
 # Related projects
 So far, we have encountered only a handful of headphone-based indoor AAR projects utilising six-degrees-of-freedom. In the list below there are a few works we are aware of and have been inspired by. After them, a few interesting location-based outdoor examples are listed − utlising GNSS (satellite navigation) capabilities of mobile phones − even though our focus is currently greatly on tackling the challenges of indoor tracking.
 
