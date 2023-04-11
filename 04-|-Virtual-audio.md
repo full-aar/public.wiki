@@ -29,4 +29,11 @@ Also, for some scenes in our demo, we are experimenting with Zylia's volumetric 
 - can be emulated using scripting with filters, reverb parameters, etc
 - even better, if direct sound can be convoluted using spatial room impulse responses (SRIRs) from the real venue
 
+# Comparison of virtual audio plugins
+Here, we will be comparing virtual audio plugins for game engines and audio middleware
+Work-in-progress
 
+|Plugin     |Unity|Unreal|Wwise |FMOD  |OS                              |Method|Pathing|HTRF     |GPU |Updated|Pros|Cons|Notes|
+|-----------|-----|------|------|------|--------------------------------|------|-------|---------|------------|-------------|----|----|-----|
+|dearVR     |Yes  |No    |No    |No    |PC, Mac                         |      |No    |1 general|No  |       |Good externalisation, easy to use|No acoustic propagation|Apple Silicon may cause gray hair|
+|Steam Audio|Yes   |Yes  |No    |Yes   |PC, Mac, SteamOs, Linux, Android|      |      |1 generic + SOFA|Yes (Windows 64bit only)   |       |  |Early reflection reverbs sound weird, metallic    |     |
