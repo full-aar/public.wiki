@@ -48,12 +48,13 @@ Still an early prototype. Changes for the upcoming prototype versions:
 - cover/casing
 - neat earpad cable routing
 
-#### Comparison of open-back headphones with lower impedance 
+#### Comparison of some open-back headphones with low/medium impedance 
 | Model                     | Impedance | Weight | Price | Notes |
 | ------------------------- | --------- | ------ | ----- | ----- |
 | Beyerdynamic DT 900 PRO X | 48 Ω      | 345 g  | 229 € |       |
 | Sennheiser HD 400 Pro     | 120 Ω     | 240 g  | 225 € |       |
 | Philips Fidelio X3        | 30 Ω      | 380 g  | 299 € |       |
+| HIFIMAN HE400se           | 35 Ω      | 370 g  | 190 € |       |
 
 
 ### Camera tracking computers
