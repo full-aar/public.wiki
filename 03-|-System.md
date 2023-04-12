@@ -48,7 +48,7 @@ Still an early prototype. Changes for the upcoming prototype versions:
 - cover/casing
 - neat earpad cable routing
 
-#### Comparison of some open-back headphones with low/medium impedance 
+#### Some open-back headphones with low/medium impedance 
 | Model                     | Impedance | Weight | Price | Notes |
 | ------------------------- | --------- | ------ | ----- | ----- |
 | Beyerdynamic DT 900 PRO X | 48 Ω      | 345 g  | 229 € |       |
