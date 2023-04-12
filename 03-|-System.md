@@ -52,7 +52,8 @@ Still an early prototype. Changes for the upcoming prototype versions:
 | Model                     | Impedance | Weight | Notes |
 | ------------------------- | --------- | ------ | ----- |
 | Beyerdynamic DT 900 PRO X | 48 Ω      | 345 g  |       |
-
+| Sennheiser HD 400 Pro     | 120 Ω     | 240 g  |       |
+| Philips Fidelio X3        | 30 Ω      | 380 g  |       |
 
 
 ### Camera tracking computers
