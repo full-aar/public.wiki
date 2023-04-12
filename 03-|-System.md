@@ -44,9 +44,16 @@ Open-back headphones (currently Sennheiser HD 650) equipped with
 Still an early prototype. Changes for the upcoming prototype versions:  
 - IEM receiver and battery system to be reduced in weight and size  
 - alternative to Arduino with smaller power consumption  
-- acoustically transparent headphones with smaller impedance to better match with the IEM receiver  
+- acoustically transparent headphones with lower impedance to better match with the IEM receiver  
 - cover/casing
 - neat earpad cable routing
+
+#### Comparison of open-back headphones with lower impedance 
+| Model                     | Impedance | Weight | Notes |
+| ------------------------- | --------- | ------ | ----- |
+| Beyerdynamic DT 900 PRO X | 48 Ω      | 345 g  |       |
+
+
 
 ### Camera tracking computers
 NVIDIA Jetson Xavier computers with Ubuntu interpreting camera signal from Stereolabs ZED stereo/depth cameras with
