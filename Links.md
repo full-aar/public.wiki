@@ -6,4 +6,6 @@ Work in progress.
 
 [Cuevas-Rodríguez et al., 2019: 3D Tune-In Toolkit: An open-source library for real-time binaural spatialisation](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0211899)
 
+[Gould, 2018: Let’s Test: 3D Audio Spatialization Plugins](https://designingsound.org/2018/03/29/lets-test-3d-audio-spatialization-plugins/)
+
 [Borens & Roginska, 2011: The Effects of Headphones on Listener HRTF Preference](https://www.researchgate.net/publication/266885697_The_Effects_of_Headphones_on_Listener_HRTF_Preference)
