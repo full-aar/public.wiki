@@ -4,4 +4,6 @@ Work in progress.
 
 [Firat, Massei, Masullo, 2021: 3D sound spatialization with game engines: the virtual acoustics performance of a game engine and a middleware for interactive audio design](https://link.springer.com/article/10.1007/s10055-021-00589-0)
 
+[Cuevas-Rodríguez et al.: 3D Tune-In Toolkit: An open-source library for real-time binaural spatialisation](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0211899)
+
 [Borens & Roginska, 2011: The Effects of Headphones on Listener HRTF Preference](https://www.researchgate.net/publication/266885697_The_Effects_of_Headphones_on_Listener_HRTF_Preference)
