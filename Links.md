@@ -2,4 +2,6 @@ Work in progress.
 
 [Götz, Schlecht & Pulkki, 2022: Common-slope modeling of late reverberation in coupled rooms](https://research.aalto.fi/en/publications/common-slope-modeling-of-late-reverberation-in-coupled-rooms)
 
+[Firat, Massei, Masullo, 2021: 3D sound spatialization with game engines: the virtual acoustics performance of a game engine and a middleware for interactive audio design](https://link.springer.com/article/10.1007/s10055-021-00589-0)
+
 [Borens & Roginska, 2011: The Effects of Headphones on Listener HRTF Preference](https://www.researchgate.net/publication/266885697_The_Effects_of_Headphones_on_Listener_HRTF_Preference)
