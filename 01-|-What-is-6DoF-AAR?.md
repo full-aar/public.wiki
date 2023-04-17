@@ -62,4 +62,3 @@ When an object can move freely in three-dimensional space, it's called having "s
 ## Scene generator
 
 A key element of AAR is a system that controls and feeds audio to the user based on interactional rules and sensory data. Ronald Azuma called this a 'scene generator' (1997, p. 363). Scene generator is often computer software, running on a game engine or it can be purpose-built for the experience. Game engines like Unity or Unreal Engine offer an easy and flexible way to create 6DoF AAR experiences.
-
