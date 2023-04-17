@@ -36,3 +36,30 @@ Growl Patrol by Queen's University in Ontario, Canada (2011): A geolocative audi
 # Technical requirements
 
 W.I.P. Generally, what it takes to make a 6DoF AAR experience?
+
+To create a convincing acoustic illusion, we must deceive the user's hearing into thinking the virtual sounds are real. This requires a system that can playback or synthesise audio events in a virtual space and render them to the user's ears to mimic real-world propagation. For that, we can use at least three means:
+1) Direct augmentation: loudspeakers hidden in the real-world environment (Normand, Servières & Moreau, 2012)
+2) Wave field synthesis (WFS): a large number of loudspeakers used to produce ’holophonic’ sounds inside the
+listening space (Daniel et al., 2003)
+3) Headphone-based 6DoF system like ours
+
+Since our project concentrates on the third option, the requirements for it will be discussed below. The principles of a 6DoF AAR system have been described already in the 1990s by Jens Blauert (1997, p. 386) and Benjamin Bederson (1995, pp. 210–211) without much difference to more modern setups (e.g., Albrecht, 2016b, pp. 22–23).
+
+## Spatialiser
+
+Spatialiser is a software plugin that receives information about sound locations with their actual audio content from a scene generator programme, often running on a game engine. Spatialiser can also incorporate an acoustic model of the real or imagined space for simulating reverberations and other surface reflections. Using HRTF's, it creates a binaural render for the sounds and their reflections, making the sounds appear to emanate from the environment, outside of the user's head.
+
+## Headphones
+
+Headphones feed the binaurally rendered audio to the user’s ears and enable a subjective auditory experience in contrast to using loudspeakers embedded in the environment. One of the key attributes of the headphones is their acoustic transparency. In general, one can argue that acoustically transparent headphones potentially attribute to a more plausible acoustic illusion of virtual sounds co-existing with the real world, whereas acoustically isolating headphones allow more control over the virtual soundscape.
+
+## Positional tracking
+
+To keep the virtual sounds fixed in their three-dimensional positions regardless of the spatial location and orientation of the user, a tracking system is required. According to the head movements in the real world, the virtual environment is rotated and moved to keep it stationed with its physical counterpart.
+
+When an object can move freely in three-dimensional space, it's called having "six degrees of freedom" (6DoF), consisting of three position coordinates (x, y, z) and three orientation angles (yaw, pitch, roll). With 6DoF tracking, a fully immersive AAR experience can be created, allowing users to move freely while sounds are rendered from their intended positions.
+
+## Scene generator
+
+A key element of AAR is a system that controls and feeds audio to the user based on interactional rules and sensory data. Ronald Azuma called this a 'scene generator' (1997, p. 363). Scene generator is often computer software, running on a game engine or it can be purpose-built for the experience. Game engines like Unity or Unreal Engine offer an easy and flexible way to create 6DoF AAR experiences.
+
