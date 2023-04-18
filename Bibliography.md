@@ -12,13 +12,13 @@
 
 W.I.P.  
 
-## Perception, senses, relation to surrroundings  
-
-W.I.P.
-
 ## Narrative techniques 
 
 W.I.P.  
+
+## Perception, senses, relation to surrroundings  
+
+W.I.P.
 
 ## Spatial audio
 
