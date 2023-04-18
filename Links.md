@@ -10,6 +10,8 @@ Blauert, 1997: Spatial hearing: The psychophysics of human sound localization (R
 
 [Borens & Roginska, 2011: The Effects of Headphones on Listener HRTF Preference](https://www.researchgate.net/publication/266885697_The_Effects_of_Headphones_on_Listener_HRTF_Preference)[Cuevas-Rodríguez et al., 2019: 3D Tune-In Toolkit: An open-source library for real-time binaural spatialisation](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0211899)
 
+[Daniel, Moreau & Nicol, 2003: Further Investigations of High-Order Ambisonics and Wavefield Synthesis for Holophonic Sound Imaging. 18. AES Convention Paper 5788, (2003 March).](http://www.aes.org/e-lib/browse.cfm?elib=12567)
+
 [Firat, Massei & Masullo, 2021: 3D sound spatialization with game engines: the virtual acoustics performance of a game engine and a middleware for interactive audio design](https://link.springer.com/article/10.1007/s10055-021-00589-0)
 
 [Gould, 2018: Let’s Test: 3D Audio Spatialization Plugins](https://designingsound.org/2018/03/29/lets-test-3d-audio-spatialization-plugins/)
