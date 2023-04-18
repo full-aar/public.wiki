@@ -39,7 +39,7 @@ In the project, we are particularily interested in the following topics:
 
 # Schedule
 
-The project started in September 2021, and with the current EU funding the project will last at least until the end of 2023. The first 1.5 years have been testing different technologies for indoor tracking and virtual audio. Simultaneously, we have been brainstorming with countless narrative ideas and writing scenes for the first demo experience. (You can check the other pages on this wiki for more about our efforts and findings in positional tracking, virtual audio, narrative exploration, system architecture, etc.)
+The project started in September 2021, and with the current EU funding, the project will last at least until the end of 2023. The first 1.5 years have been testing different technologies for indoor tracking and virtual audio. Simultaneously, we have been brainstorming with countless narrative ideas and writing scenes for the first demo experience. (You can check the other pages on this wiki for more about our efforts and findings in positional tracking, virtual audio, narrative exploration, system architecture, etc.)
 
 Now, as the technical setup is about to work as intended, enabling a more or less smooth 6DoF AAR experience, we have been concentrating more on the first demo to be premiered this year (2023). The first dialogue recordings have been conducted in November 2022, and they will still continue during this spring. Narrative scripting in game engine and sound design work are getting more intense. We are also starting to make tests with two simultaneous users hearing the story from alternate points of view.
 
