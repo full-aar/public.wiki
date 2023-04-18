@@ -1,10 +1,26 @@
-Work in progress.
-
-# Reference
+## AR and AAR
 
 [Albrecht, 2016: Methods and applications of mobile audio augmented reality](https://aaltodoc.aalto.fi:443/handle/123456789/21198)  
 
 [Azuma, 1997: A Survey of Augmented Reality. Presence: Teleoperators and Virtual Environments](https://doi.org/10.1162/pres.1997.6.4.355)  
+
+[Harju, 2021: Exploring narrative possibilities of audio augmented reality with six degrees of freedom](https://aaltodoc.aalto.fi/handle/123456789/108358)  
+
+[Normand, Servières & Moreau, 2012: A new typology of augmented reality applications.](https://dl.acm.org/doi/10.1145/2160125.2160143)  
+
+## Interactivity
+
+W.I.P.  
+
+## Perception, senses, relation to surrroundings  
+
+W.I.P.
+
+## Narrative techniques 
+
+W.I.P.  
+
+## Spatial audio
 
 Blauert, 1997: Spatial hearing: The psychophysics of human sound localization (Rev. ed). MIT Press  
 
@@ -20,10 +36,6 @@ Blauert, 1997: Spatial hearing: The psychophysics of human sound localization (R
 
 [Götz, Schlecht & Pulkki, 2022: Common-slope modeling of late reverberation in coupled rooms](https://research.aalto.fi/en/publications/common-slope-modeling-of-late-reverberation-in-coupled-rooms)  
 
-[Harju, 2021: Exploring narrative possibilities of audio augmented reality with six degrees of freedom](https://aaltodoc.aalto.fi/handle/123456789/108358)  
-
 [Laamanen, 2019: Virtual Heritage: Audio design for immersive virtual environments using researched spatializers](https://aaltodoc.aalto.fi/handle/123456789/32355)  
-
-[Normand, Servières & Moreau, 2012: A new typology of augmented reality applications.](https://dl.acm.org/doi/10.1145/2160125.2160143)  
 
 Xie, 2013: Head-Related Transfer Function and Virtual Auditory Display: Second Edition. J. Ross Publishing.  
