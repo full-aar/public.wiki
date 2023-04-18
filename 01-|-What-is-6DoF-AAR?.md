@@ -51,7 +51,7 @@ Spatialiser is a software plugin that receives information about sound locations
 
 ## Headphones
 
-Headphones feed the binaurally rendered audio to the user’s ears and enable a subjective auditory experience in contrast to using loudspeakers embedded in the environment. One of the key attributes of the headphones is their acoustic transparency. In general, one can argue that acoustically transparent headphones potentially attribute to a more plausible acoustic illusion of virtual sounds co-existing with the real world, whereas acoustically isolating headphones allow more control over the virtual soundscape.
+Headphones feed the binaurally rendered audio to the user’s ears and enable a subjective auditory experience in contrast to using loudspeakers. One of the key attributes of the headphones is their acoustic transparency. In general, one can argue that acoustically transparent headphones potentially attribute to a more plausible acoustic illusion of virtual sounds co-existing with the real world, whereas acoustically isolating headphones allow more control over the virtual soundscape.
 
 ## Positional tracking
 
