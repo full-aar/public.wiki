@@ -43,7 +43,7 @@ To create a convincing acoustic illusion, we must deceive the user's hearing int
 listening space (Daniel et al., 2003)
 3) Headphone-based 6DoF system like ours
 
-Since our project concentrates on the third option, the requirements for it will be discussed below. The principles of a 6DoF AAR system have been described already in the 1990s by Jens Blauert (1997, p. 386) and Benjamin Bederson (1995, pp. 210–211) without much difference to more modern setups (e.g., Albrecht, 2016b, pp. 22–23).
+Since our project concentrates on the third option, the requirements for it will be discussed below. The principles of a 6DoF AAR system have been described already in the 1990s by Jens Blauert (1997, p. 386) and Benjamin Bederson (1995, pp. 210–211) without much difference to more modern setups (e.g., Albrecht, 2016, pp. 22–23).
 
 ## Spatialiser
 
