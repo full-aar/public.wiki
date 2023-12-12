@@ -1,4 +1,4 @@
-The Full-AAR project has a new site: <src="https://fullaar.org">fullaar.org</a>!
+The Full-AAR project has a new site: [fullaar.org](https://fullaar.org)!
 
 On these pages, we present the Full-AAR project and share our findings and suggestions on methods, technologies, and best practices for creating 6DoF AAR experiences.
 
