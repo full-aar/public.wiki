@@ -1,1 +1,1 @@
-The Full-AAR project has a new site: [fullaar.org](https://fullaar.org)!
+### Please visit the new site → [fullaar.org](https://fullaar.org)!
